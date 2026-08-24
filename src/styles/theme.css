@@ -1,0 +1,62 @@
+/* ===================================================================
+   YusraBiz AI — Design Tokens
+   Concept: "Ledger & Glass" — a night-ledger workspace. The base surface
+   reads like soft-molded paper under low light (neumorphism); insight
+   and AI moments float above it on frosted panes (glassmorphism).
+   =================================================================== */
+
+:root {
+  /* ---- Core surfaces (ink-navy, tuned so both neumorphic shadow
+     directions read clearly) ---- */
+  --bg-app: #12151c;
+  --bg-surface: #171b24;
+  --bg-surface-raised: #1a1f29;
+  --bg-well: #10131a;
+
+  /* Neumorphic dual-shadow pair, derived from --bg-surface */
+  --shadow-light: rgba(255, 255, 255, 0.035);
+  --shadow-dark: rgba(0, 0, 0, 0.55);
+  --shadow-dark-soft: rgba(0, 0, 0, 0.35);
+
+  /* Glass panels */
+  --glass-fill: rgba(232, 236, 245, 0.045);
+  --glass-fill-strong: rgba(232, 236, 245, 0.08);
+  --glass-border: rgba(232, 236, 245, 0.1);
+  --glass-border-strong: rgba(232, 236, 245, 0.18);
+
+  /* Text */
+  --text-primary: #eceff5;
+  --text-secondary: #aeb6c7;
+  --text-muted: #6c7688;
+  --text-faint: #4b5261;
+
+  /* Accents — named for their ledger role */
+  --ink-teal: #2fd8a9;       /* growth / positive movement */
+  --ink-teal-dim: #1f9a79;
+  --ink-amber: #f0a93e;      /* attention / restock */
+  --ink-amber-dim: #b87c22;
+  --ink-coral: #f2685c;      /* decline / risk */
+  --ink-violet: #8f7ff6;     /* AI / synthetic insight */
+  --ink-violet-soft: #b9aefb;
+
+  /* Gradients */
+  --grad-thread: linear-gradient(90deg, #2fd8a9 0%, #8f7ff6 55%, #f0a93e 100%);
+  --grad-violet: linear-gradient(135deg, #8f7ff6 0%, #6a5cf0 100%);
+  --grad-glass-sheen: linear-gradient(135deg, rgba(255,255,255,0.09), rgba(255,255,255,0) 45%);
+
+  /* Type */
+  --font-display: 'Sora', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', monospace;
+
+  /* Radii */
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-pill: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 160ms;
+  --dur-med: 320ms;
+}
